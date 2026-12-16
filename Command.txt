@@ -1,0 +1,6 @@
+cd %USERPROFILE%\Desktop\StudentRecordSystem
+java -cp "bin;lib\*" Main
+
+cd %USERPROFILE%\Desktop\StudentRecordSystem
+javac -cp "lib\*" -d bin src\*.java
+java -cp "bin;lib\*" StudentGUI
